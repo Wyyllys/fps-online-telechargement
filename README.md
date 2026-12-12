@@ -3,16 +3,16 @@
 Jeu de tir à la première personne en équipes, à jouer seul contre des IA ou à plusieurs en réseau.
 Prototype gratuit, en cours de développement.
 
-## [Télécharger la dernière version (Windows, 129 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
+## [Télécharger la dernière version (Windows, 131 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
 
 ![Le mode conquête](images/conquete.jpg)
 
 ## Ce qu'on y trouve
 - **Conquête** : prendre et tenir les drapeaux, jusqu'à 12 contre 12 ; ou **combat par équipes**.
 - Deux cartes : **Granges** (hameau, petites équipes) et **Méandre** (ville dans une boucle de rivière).
-- Quatre classes : Voltigeur, Mitrailleur, Secouriste, Guetteur.
+- Quatre classes : Voltigeur, Mitrailleur, Secouriste, Guetteur, chacune avec son arme et son équipement (bazooka, munitions, soins, fumigènes) ; toutes ont un pistolet et des grenades.
 - Des IA complètent les équipes et laissent leur place aux joueurs qui arrivent.
-- Touches modifiables, au clavier comme à la souris.
+- Touches modifiables, au clavier comme à la souris ; axe vertical de la souris inversable.
 
 ## Lancer le jeu
 Il n'y a rien à installer : un seul fichier, pour Windows 10 ou 11 en 64 bits.
