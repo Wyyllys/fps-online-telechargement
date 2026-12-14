@@ -12,6 +12,7 @@ Prototype gratuit, en cours de développement.
 - Trois cartes : **Granges** (hameau, petites équipes), **Méandre** (ville dans une boucle de rivière) et **Quartier** (bourg et champs d'après
   un lieu réel) ; des jeeps à l'essai sur les deux dernières.
 - Quatre classes : Voltigeur, Mitrailleur, Secouriste, Guetteur, chacune avec son arme et son équipement (bazooka, munitions, soins, fumigènes) ; toutes ont un pistolet et des grenades.
+- **Escouades** de quatre : réapparaître sur un membre, changer d'escouade ou créer la sienne ; les IA jouent aussi en escouade.
 - Le Secouriste relève les équipiers à terre ; la vie remonte seule quand on n'est plus touché.
 - Mini-carte et grande carte : équipiers, adversaires signalés, tirs entendus.
 - Des IA complètent les équipes et laissent leur place aux joueurs qui arrivent.
