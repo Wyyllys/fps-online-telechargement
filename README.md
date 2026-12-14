@@ -9,7 +9,8 @@ Prototype gratuit, en cours de développement.
 
 ## Ce qu'on y trouve
 - **Conquête** : prendre et tenir les drapeaux, jusqu'à 12 contre 12 ; ou **combat par équipes**.
-- Deux cartes : **Granges** (hameau, petites équipes) et **Méandre** (ville dans une boucle de rivière), avec des jeeps à l'essai sur Méandre.
+- Trois cartes : **Granges** (hameau, petites équipes), **Méandre** (ville dans une boucle de rivière) et **Quartier** (bourg et champs d'après
+  un lieu réel) ; des jeeps à l'essai sur les deux dernières.
 - Quatre classes : Voltigeur, Mitrailleur, Secouriste, Guetteur, chacune avec son arme et son équipement (bazooka, munitions, soins, fumigènes) ; toutes ont un pistolet et des grenades.
 - Le Secouriste relève les équipiers à terre ; la vie remonte seule quand on n'est plus touché.
 - Mini-carte et grande carte : équipiers, adversaires signalés, tirs entendus.
@@ -33,4 +34,5 @@ Tous les joueurs doivent avoir **la même version**.
 ## Licences
 Fait avec [Godot Engine](https://godotengine.org) (licence MIT) ; les licences du moteur et de ses composants sont
 dans `LICENCES.txt`. Images et textures générées avec Z-Image Turbo, modèles 3D avec Pixal3D, bruitages avec
-Stable Audio 3 (Stability AI).
+Stable Audio 3 (Stability AI). Carte Quartier d'après les données de l'IGN (BD TOPO, RGE ALTI, BD ORTHO) reçues le 14/12/2026,
+licence ouverte Etalab 2.0.
