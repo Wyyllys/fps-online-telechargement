@@ -3,14 +3,16 @@
 Jeu de tir à la première personne en équipes, à jouer seul contre des IA ou à plusieurs en réseau.
 Prototype gratuit, en cours de développement.
 
-## [Télécharger la dernière version (Windows, 131 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
+## [Télécharger la dernière version (Windows, 250 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
 
 ![Le mode conquête](images/conquete.jpg)
 
 ## Ce qu'on y trouve
 - **Conquête** : prendre et tenir les drapeaux, jusqu'à 12 contre 12 ; ou **combat par équipes**.
-- Deux cartes : **Granges** (hameau, petites équipes) et **Méandre** (ville dans une boucle de rivière).
+- Deux cartes : **Granges** (hameau, petites équipes) et **Méandre** (ville dans une boucle de rivière), avec des jeeps à l'essai sur Méandre.
 - Quatre classes : Voltigeur, Mitrailleur, Secouriste, Guetteur, chacune avec son arme et son équipement (bazooka, munitions, soins, fumigènes) ; toutes ont un pistolet et des grenades.
+- Le Secouriste relève les équipiers à terre ; la vie remonte seule quand on n'est plus touché.
+- Mini-carte et grande carte : équipiers, adversaires signalés, tirs entendus.
 - Des IA complètent les équipes et laissent leur place aux joueurs qui arrivent.
 - Touches modifiables, au clavier comme à la souris ; axe vertical de la souris inversable.
 
@@ -30,4 +32,5 @@ Tous les joueurs doivent avoir **la même version**.
 
 ## Licences
 Fait avec [Godot Engine](https://godotengine.org) (licence MIT) ; les licences du moteur et de ses composants sont
-dans `LICENCES.txt`. Textures générées avec Z-Image Turbo, bruitages avec Stable Audio 3 (Stability AI).
+dans `LICENCES.txt`. Images et textures générées avec Z-Image Turbo, modèles 3D avec Pixal3D, bruitages avec
+Stable Audio 3 (Stability AI).
