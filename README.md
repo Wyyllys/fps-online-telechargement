@@ -3,14 +3,16 @@
 Jeu de tir à la première personne en équipes, à jouer seul contre des IA ou à plusieurs en réseau.
 Prototype gratuit, en cours de développement.
 
-## [Télécharger la dernière version (Windows, 250 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
+## [Télécharger la dernière version (Windows, 294 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
 
 ![Le mode conquête](images/conquete.jpg)
 
 ## Ce qu'on y trouve
-- **Conquête** : prendre et tenir les drapeaux, jusqu'à 12 contre 12 ; ou **combat par équipes**.
-- Trois cartes : **Granges** (hameau, petites équipes), **Méandre** (ville dans une boucle de rivière) et **Quartier** (bourg et champs d'après
-  un lieu réel) ; des jeeps à l'essai sur les deux dernières.
+- **Conquête** : prendre et tenir les drapeaux, jusqu'à 24 contre 24 ; ou **combat par équipes**.
+- Quatre cartes : **Granges** (hameau, petites équipes), **Méandre** (ville dans une boucle de rivière), **Quartier** (bourg et champs d'après
+  un lieu réel, maisons où l'on entre) et **Libercourt** (ville minière en pente, drapeaux à prendre dans l'ordre).
+- **Véhicules** sur les trois dernières : jeep, VBT à tourelle et char ; les IA s'en servent aussi.
+- **Décor destructible** : végétation, petits objets, murets, et murs des maisons à percer à la roquette ou à l'obus.
 - Quatre classes : Voltigeur, Mitrailleur, Secouriste, Guetteur, chacune avec son arme et son équipement (bazooka, munitions, soins, fumigènes) ; toutes ont un pistolet et des grenades.
 - **Escouades** de quatre : réapparaître sur un membre, changer d'escouade ou créer la sienne ; les IA jouent aussi en escouade.
 - Le Secouriste relève les équipiers à terre ; la vie remonte seule quand on n'est plus touché.
