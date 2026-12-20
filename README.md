@@ -16,10 +16,11 @@ Prototype gratuit, en cours de développement.
 - **Décor destructible** : végétation, petits objets, murets, et murs des maisons à percer à la roquette ou à l'obus ; les maisons de Granges s'écroulent par pans.
 - Cinq classes : Voltigeur, Mitrailleur, Secouriste, Guetteur, Forces spéciales, chacune avec son arme et son équipement (bazooka, munitions, soins, fumigènes, C4) ; toutes ont un pistolet et des grenades.
 - **Escouades** de quatre : réapparaître sur un membre, changer d'escouade ou créer la sienne ; les IA jouent aussi en escouade.
-- On rampe, on plonge en pleine course, on passe par les fenêtres.
+- On rampe, on glisse ou on plonge en pleine course, on saute par les fenêtres.
 - Le Secouriste relève les équipiers à terre ; la vie remonte seule quand on n'est plus touché.
 - Mini-carte et grande carte : équipiers, adversaires signalés, tirs entendus.
-- Des IA complètent les équipes et laissent leur place aux joueurs qui arrivent.
+- Des IA complètent les équipes et laissent leur place aux joueurs qui arrivent ; on peut changer de camp en cours de partie.
+- À la fin d'une manche, l'hôte choisit la partie suivante (carte, mode, IA, tickets) et tout le monde suit.
 - Touches modifiables, au clavier comme à la souris ; axe vertical de la souris inversable.
 
 ## Lancer le jeu
