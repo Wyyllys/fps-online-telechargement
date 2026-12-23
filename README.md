@@ -3,15 +3,18 @@
 Jeu de tir à la première personne en équipes, à jouer seul contre des IA ou à plusieurs en réseau.
 Prototype gratuit, en cours de développement.
 
-## [Télécharger la dernière version (Windows, 309 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
+## Télécharger la dernière version
+- [**Windows** (332 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
+- [**Linux** (204 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online_linux.tar.gz)
 
 ![Le mode conquête](images/conquete.jpg)
 
 ## Ce qu'on y trouve
 - **Conquête** : prendre et tenir les drapeaux, jusqu'à 24 contre 24 ; ou **combat par équipes**.
-- Quatre cartes : **Granges** (hameau, petites équipes), **Méandre** (ville dans une boucle de rivière), **Quartier** (bourg et champs d'après
-  un lieu réel, maisons où l'on entre) et **Libercourt** (ville minière en pente, drapeaux à prendre dans l'ordre).
-- **Véhicules** sur les trois dernières : jeep, VBT à tourelle et char, conduits depuis leur poste de pilotage ; zones de ravitaillement pour
+- Six cartes : **Granges** (hameau, petites équipes), **Méandre** (ville dans une boucle de rivière), **Quartier** (bourg et champs d'après
+  un lieu réel, maisons où l'on entre), **Libercourt** (ville minière en pente, drapeaux à prendre dans l'ordre), et deux cartes d'infanterie
+  d'après des lieux réels : **Usine** (bâtiments, cour et maison) et **Le Moulin** (maison entourée par la rivière et vieux moulin).
+- **Véhicules** sur Méandre, Quartier et Libercourt : jeep, VBT à tourelle et char, conduits depuis leur poste de pilotage ; zones de ravitaillement pour
   les réparer et refaire leurs munitions ; les IA s'en servent aussi.
 - **Décor destructible** : végétation, petits objets, murets, et murs des maisons à percer à la roquette ou à l'obus ; les maisons de Granges s'écroulent par pans.
 - Cinq classes : Voltigeur, Mitrailleur, Secouriste, Guetteur, Forces spéciales, chacune avec son arme et son équipement (bazooka, munitions, soins, fumigènes, C4) ; toutes ont un pistolet et des grenades.
@@ -24,21 +27,24 @@ Prototype gratuit, en cours de développement.
 - Touches modifiables, au clavier comme à la souris ; axe vertical de la souris inversable.
 
 ## Lancer le jeu
-Il n'y a rien à installer : un seul fichier, pour Windows 10 ou 11 en 64 bits.
+Il n'y a rien à installer.
 
-Au premier lancement, Windows affiche un avertissement, car le jeu n'est pas signé : cliquer sur
+**Windows** 10 ou 11 en 64 bits : un seul fichier. Au premier lancement, Windows affiche un avertissement, car le jeu n'est pas signé : cliquer sur
 « Informations complémentaires », puis « Exécuter quand même ». Pour vérifier que le fichier est bien celui
 publié ici, son empreinte SHA-256 est donnée avec chaque version.
 
+**Linux** en 64 bits, avec une carte graphique compatible Vulkan : extraire l'archive (`tar xzf FPS_Online_linux.tar.gz`), puis lancer
+`FPS_Online/FPS_Online.x86_64`. Version nouvelle, encore peu essayée.
+
 ## Jouer à plusieurs
-Tous les joueurs doivent avoir **la même version**.
+Tous les joueurs doivent avoir **la même version** ; Windows et Linux jouent ensemble.
 - **Même réseau** : un joueur choisit « Héberger sur le réseau local », les autres tapent son adresse puis « Rejoindre ».
 - **Par internet** : « Héberger sur internet » ouvre le port sur la box et affiche l'adresse à donner. Si la box
   refuse, ouvrir le port **47400 en UDP** vers le PC qui héberge. Le jeu par internet n'a pas encore été essayé.
-- L'hôte doit autoriser le jeu dans le pare-feu de Windows.
+- L'hôte doit autoriser le jeu dans son pare-feu.
 
 ## Licences
 Fait avec [Godot Engine](https://godotengine.org) (licence MIT) ; les licences du moteur et de ses composants sont
 dans `LICENCES.txt`. Images et textures générées avec Z-Image Turbo, modèles 3D avec Pixal3D, bruitages avec
-Stable Audio 3 (Stability AI). Carte Quartier d'après les données de l'IGN (BD TOPO, RGE ALTI, BD ORTHO) reçues le 14/12/2026,
+Stable Audio 3 (Stability AI). Cartes Quartier (données reçues le 14/12/2026), Usine (21/12/2026) et Le Moulin d'après les données de l'IGN (BD TOPO, RGE ALTI, BD ORTHO),
 licence ouverte Etalab 2.0.
