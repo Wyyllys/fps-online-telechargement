@@ -4,8 +4,8 @@ Jeu de tir à la première personne en équipes, à jouer seul contre des IA ou 
 Prototype gratuit, en cours de développement.
 
 ## Télécharger la dernière version
-- [**Windows** (418 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
-- [**Linux** (284 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online_linux.tar.gz)
+- [**Windows** (583 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
+- [**Linux** (393 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online_linux.tar.gz)
 
 ![Le mode conquête](images/conquete.jpg)
 
@@ -16,10 +16,11 @@ Prototype gratuit, en cours de développement.
   d'après des lieux réels : **Usine** (bâtiments, cour et maison) et **Le Moulin** (maison entourée par la rivière et vieux moulin).
 - **Véhicules** sur Méandre, Quartier et Libercourt : jeep, VBT à tourelle et char, conduits depuis leur poste de pilotage ; zones de ravitaillement pour
   les réparer et refaire leurs munitions ; les IA s'en servent aussi.
-- **Décor destructible** : végétation, petits objets, murets, et murs des maisons à percer à la roquette ou à l'obus ; les maisons de Granges s'écroulent par pans, et les bâtiments du Moulin se démolissent presque en entier.
+- **Décor destructible** : végétation, petits objets, murets, et murs des maisons à percer à la roquette ou à l'obus ; les maisons de Granges s'écroulent par pans, et les bâtiments du Moulin et de l'Usine se démolissent presque en entier.
 - Cinq classes : Voltigeur, Mitrailleur, Secouriste, Guetteur, Forces spéciales, chacune avec son arme et son équipement (bazooka, munitions, soins, fumigènes, C4) ; toutes ont un pistolet et des grenades.
 - **Escouades** de quatre : réapparaître sur un membre, changer d'escouade ou créer la sienne ; les IA jouent aussi en escouade.
-- On rampe, on glisse ou on plonge en pleine course, on saute par les fenêtres.
+- On rampe, on glisse ou on plonge en pleine course, on saute par les fenêtres, on nage et on escalade les berges.
+- Annonces de duels et de séries quand un joueur humain en abat un autre.
 - Le Secouriste relève les équipiers à terre ; la vie remonte seule quand on n'est plus touché.
 - Mini-carte et grande carte : équipiers, adversaires signalés, tirs entendus.
 - Des IA complètent les équipes et laissent leur place aux joueurs qui arrivent ; on peut changer de camp en cours de partie.
