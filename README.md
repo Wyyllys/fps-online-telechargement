@@ -4,8 +4,8 @@ Jeu de tir à la première personne en équipes, à jouer seul contre des IA ou 
 Prototype gratuit, en cours de développement.
 
 ## Télécharger la dernière version
-- [**Windows** (646 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
-- [**Linux** (447 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online_linux.tar.gz)
+- [**Windows** (648 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online.exe)
+- [**Linux** (451 Mo)](https://github.com/Wyyllys/fps-online-telechargement/releases/latest/download/FPS_Online_linux.tar.gz)
 
 ![Le mode conquête](images/conquete.jpg)
 
@@ -24,7 +24,7 @@ Prototype gratuit, en cours de développement.
 - Annonces de duels, de séries et d'exploits : tir à la tête, très loin, dernier debout…
 - Le Secouriste relève les équipiers à terre ; la vie remonte seule quand on n'est plus touché.
 - Mini-carte et grande carte : équipiers, adversaires signalés, tirs entendus.
-- Des IA complètent les équipes et laissent leur place aux joueurs qui arrivent ; on peut changer de camp en cours de partie.
+- Des IA complètent les équipes, attaquent en groupe et laissent leur place aux joueurs qui arrivent ; on peut changer de camp en cours de partie.
 - À la fin d'une manche, l'hôte choisit la partie suivante (carte, mode, IA, tickets) et tout le monde suit.
 - Touches modifiables, au clavier comme à la souris ; axe vertical de la souris inversable.
 
