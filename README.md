@@ -26,7 +26,7 @@ Prototype gratuit, en cours de développement.
 - Mini-carte et grande carte : équipiers, adversaires signalés, tirs entendus.
 - Des IA complètent les équipes, attaquent en groupe et laissent leur place aux joueurs qui arrivent ; on peut changer de camp en cours de partie.
 - À la fin d'une manche, l'hôte choisit la partie suivante (carte, mode, IA, tickets) et tout le monde suit.
-- Touches modifiables, au clavier comme à la souris ; axe vertical de la souris inversable.
+- Touches modifiables, au clavier comme à la souris ; sensibilité de la souris réglable, axe vertical inversable.
 
 ## Lancer le jeu
 Il n'y a rien à installer.
